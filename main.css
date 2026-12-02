@@ -176,3 +176,59 @@ button, input, textarea, select {
 h1 {
     font-weight: 700;
 }
+
+
+
+/* CONTACT PAGE CSS */
+
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px;
+
+    background-color: var(--black);
+    color: var(--paper);
+    border-radius: 25px;
+}
+
+.contact-info {
+    width: 45%;
+}
+
+.contact-info h1 {
+    font-size: 64px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.contact-info p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+.contact-links a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: var(--paper);
+    text-decoration: none;
+    font-size: 20px;
+
+    padding: 20px 0;
+    border-bottom: 1px solid var(--paper);
+
+    transition: color 0.3s;
+}
+
+.contact-links a:hover {
+    color: var(--orange);
+}
