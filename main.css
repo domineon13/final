@@ -22,7 +22,7 @@ img {
 }
 
 body {
-    margin: 0;
+   margin: 0;
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -33,11 +33,20 @@ body {
 
     /* Background */
     background-color: var(--green);
+    background-image: url("images/Paper-texture.png");
 
-    /* background-image: url("images/background.jpg");
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat; */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-blend-mode: screen;
+
+    background-blend-mode: multiply;
+
+    /* background-repeat: repeat; */
+    /* background-size: 512px; */
+
+    transition: background-color 0.5s;
 }
 
 .container {
@@ -50,27 +59,35 @@ body {
 
 
 .header {
-      display: flex;
+
+    display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 30px;
     gap: 20px;
 
-    background-color: var(--paper);
+    /* THIS IS TRASPARENCY ADDED TO THE COLOR */
+    background-color: rgba(249, 243, 228, 0.75);
+
+    backdrop-filter: blur(10px);
     border-radius: 25px;
 }
+
 
 .name {
      display: flex;
     align-items: center;
     justify-content: center;
 
-    border: 1px solid var(--black);
+    /* border: 1px solid var(--black); */
     border-radius: 10px;
     padding: 10px 20px;
 
     font-size: 16px;
     font-weight: 500;
+
+    /* To avoide the trasparent background, i gave color to the button */
+    background-color: var(--paper);
 }
 
 .nav {
@@ -79,10 +96,17 @@ body {
     align-items: center;
     width: 60%;
 
-    border: 1px solid var(--black);
+    /* border: 1px solid var(--black); */
     border-radius: 10px;
     padding: 10px 20px;
+
+    background-color: var(--paper);
 }
+
+/* .name,
+.nav {
+    background-color: var(--paper);
+} */
 
 .work {
     display: flex;
@@ -231,4 +255,57 @@ h1 {
 
 .contact-links a:hover {
     color: var(--orange);
+}
+
+/* COLOR SELECTOR CSS
+on all pages */
+
+.color-selector {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+}
+
+.color-btn {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: 2px solid var(--paper);
+    cursor: pointer;
+
+    transition: transform 0.3s;
+}
+
+.color-btn:hover {
+    transform: scale(1.2);
+}
+
+.color-btn:focus-visible {
+    outline: 2px solid var(--black);
+    outline-offset: 3px;
+}
+
+.color-btn.red {
+    background-color: var(--red);
+}
+
+.color-btn.yellow {
+    background-color: var(--yellow);
+}
+
+.color-btn.blue {
+    background-color: var(--blue);
+}
+
+.color-btn.green {
+    background-color: var(--green);
+}
+
+.color-btn.orange {
+    background-color: var(--orange);
+}
+
+.color-btn.paper {
+    background-color: var(--paper);
 }
