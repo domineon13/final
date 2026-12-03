@@ -33,7 +33,7 @@ body {
 
     /* Background */
     background-color: var(--green);
-    background-image: url("images/Paper-texture.png");
+    background-image: url("img/paper-texture.png");
 
     background-size: cover;
     background-position: center;
@@ -103,6 +103,14 @@ body {
     background-color: var(--paper);
 }
 
+.nav a {
+    text-decoration: none;
+    color: var(--black);
+    font-size: 16px;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
 /* .name,
 .nav {
     background-color: var(--paper);
@@ -153,13 +161,7 @@ button, input, textarea, select {
     font-family: inherit;
 }
 
-.nav a {
-    text-decoration: none;
-    color: var(--black);
-    font-size: 16px;
-    font-weight: 400;
-    transition: color 0.3s;
-}
+
 
 .thumbnail img {
     width: 100%;
