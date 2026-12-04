@@ -187,8 +187,10 @@ button, input, textarea, select {
 .nav a.active {
     color: var(--red);
 }
+
+/* type font sizes */
 .name {
-    font-weight: 500;
+    font-weight: 700;
 }
 
 .nav a {
